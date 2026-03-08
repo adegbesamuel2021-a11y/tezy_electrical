@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1772872493025",
+    "date": "2026-03-07T08:34:53.101Z",
+    "name": "abel malachi",
+    "phone": "09054336991",
+    "location": "billiri junction",
+    "service": "electronics",
+    "message": "",
+    "status": "pending"
+  },
+  {
+    "id": "1772873383996",
+    "date": "2026-03-07T08:49:43.996Z",
+    "name": "Jane Smith",
+    "phone": "08087654321",
+    "location": "456 Testing Ave",
+    "service": "electronics",
+    "message": "Need my TV fixed",
+    "status": "pending"
+  },
+  {
+    "id": "1772873999202",
+    "date": "2026-03-07T08:59:59.202Z",
+    "name": "Samuel Adegbe",
+    "phone": "08075683817",
+    "location": "Tafawa Balewa Bauchi",
+    "service": "electronics",
+    "message": "",
+    "status": "accepted"
+  }
+]
